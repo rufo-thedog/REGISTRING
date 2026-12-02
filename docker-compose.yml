@@ -1,0 +1,13 @@
+services:
+  jornada:
+    build: .
+    container_name: registro-jornada
+    restart: unless-stopped
+    environment:
+      TOKEN: ${TOKEN:?Crea el archivo .env con TOKEN=...}
+    ports:
+      - "127.0.0.1:8000:8000"   # solo accesible desde la propia máquina; Tailscale lo publica
+    volumes:
+      - jornadas_data:/data
+volumes:
+  jornadas_data:

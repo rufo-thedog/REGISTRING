@@ -1,0 +1,17 @@
+# Secretos y datos: nunca se suben
+.env
+data/
+*.db
+*.db-journal
+
+# Python y Node
+__pycache__/
+*.pyc
+node_modules/
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.tar.gz
