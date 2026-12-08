@@ -40,7 +40,10 @@ REGISTRING/
 ├── v1.0.1/
 └── v1.1.0/
 
-Cuando termine, ejecuta:
-
-```bash
-ls -la README.md
+```
+### TO DO LIST:
+- Administrador puede eliminar entradas.
+- Extracto mensual de facil lectura.
+- Estadisticas
+- Notificacion recordatorio en dias clave.
+  
