@@ -1,0 +1,23 @@
+# Secretos y datos: nunca se suben
+.env
+.env.*
+!.env.example
+data/
+backup/
+backups/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Python y Node
+__pycache__/
+*.pyc
+node_modules/
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.tar.gz
