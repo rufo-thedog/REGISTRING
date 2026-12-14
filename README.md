@@ -43,7 +43,8 @@ REGISTRING/
 ```
 ### TO DO LIST:
 - Administrador puede eliminar entradas.
-- Extracto mensual de facil lectura.
-- Estadisticas
-- Notificacion recordatorio en dias clave.
+- Extracto mensual de facil lectura. Envio via mail / whatsapp
+- Estadisticas.
+- Version escritorio. Aqui poder ver resumen de estadisticas, gráficas y de más.
+- Cuando jornada acaba dia siguiente, eliminar ( mas un dia ) en el libro de registros.
   
