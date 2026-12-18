@@ -1,0 +1,14 @@
+name: registro-jornada   # fija el nombre del proyecto: el volumen de datos no cambia aunque cambie el nombre de la carpeta
+services:
+  jornada:
+    build: .
+    container_name: registro-jornada
+    restart: unless-stopped
+    environment:
+      COOKIE_SECURE: ${COOKIE_SECURE:-1}
+    ports:
+      - "127.0.0.1:8000:8000"   # solo accesible desde la propia máquina; Tailscale lo publica
+    volumes:
+      - jornadas_data:/data
+volumes:
+  jornadas_data:
